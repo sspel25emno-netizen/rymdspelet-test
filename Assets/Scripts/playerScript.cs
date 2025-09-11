@@ -40,6 +40,9 @@ public class playerScript : MonoBehaviour
         if (transform.position.x >= 11)
         {
             transform.position = new Vector3(-10.9f, transform.position.y, 0);
+
+
+
                     
 
         }
